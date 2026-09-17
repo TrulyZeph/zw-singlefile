@@ -1,5 +1,5 @@
 const DISCORD_WEBHOOK = "https://discord.com/api/webhooks/1486107482026938580/l62LKSzb8f1bzKMZ1JJKsTnNaVxzQcV96y7C0TJziP3ZpFMolr6EsPJ_z9QjVhgbGjf-";
-const ZEPHWARE_URL = "../index.html";
+const ZEPHWARE_URL = "../index.svg";
 
 let buttonConfigs = [];
 let activeTag = null;

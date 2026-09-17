@@ -3,11 +3,169 @@
   <foreignObject x="0" y="0" width="100%" height="100%">
     <body xmlns="http://www.w3.org/1999/xhtml">
       <iframe id="site" style="position:fixed;top:0;left:0;width:100%;
-              height:100%;border:none;z-index:999999;"></iframe>
-      <script>
-        var decoded = atob("PCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9ImVuIj4KPGhlYWQ+CiAgPG1ldGEgY2hhcnNldD0iVVRGLTgiPgogIDxtZXRhIG5hbWU9InZpZXdwb3J0IiBjb250ZW50PSJ3aWR0aD1kZXZpY2Utd2lkdGgsIGluaXRpYWwtc2NhbGU9MS4wIj4KICA8dGl0bGU+WmVwaHdhcmU8L3RpdGxlPgogIDxsaW5rIHJlbD0ic3R5bGVzaGVldCIgaHJlZj0iaHR0cHM6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3MyP2ZhbWlseT1GcmVkb2thJmRpc3BsYXk9c3dhcCI+CiAgPHNjcmlwdD4KICAgIGlmICh3aW5kb3cubG9jYXRpb24uaHJlZiA9PT0gImh0dHBzOi8vc3RvcmFnZS5nb29nbGVhcGlzLmNvbS96ZXBod2FyZS9pbmRleC5odG1sIikgeyB3aW5kb3cubG9jYXRpb24ucmVwbGFjZSgiaHR0cHM6Ly96ZXBod2FyZS5zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2luZGV4Lmh0bWwiKTsgfQogICAgY29uc3QgdCA9IERhdGUubm93KCk7CiAgICBjb25zdCBfYmFzZSA9ICdodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvZ2gvVHJ1bHlaZXBoL3p3LXNpbmdsZWZpbGVAbWFpbi8nOwoKICAgIGNvbnN0IGNzcyA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoJ2xpbmsnKTsKICAgIGNzcy5yZWwgPSAnc3R5bGVzaGVldCc7CiAgICBjc3MuaHJlZiA9IF9iYXNlICsgJ21haW4uY3NzP3Q9JyArIHQ7CiAgICBkb2N1bWVudC5oZWFkLmFwcGVuZENoaWxkKGNzcyk7CgogICAgY29uc3QganMgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCdzY3JpcHQnKTsKICAgIGpzLnNyYyA9IF9iYXNlICsgJ21haW4uanM/dD0nICsgdDsKICAgIGpzLmRlZmVyID0gdHJ1ZTsKICAgIGRvY3VtZW50LmhlYWQuYXBwZW5kQ2hpbGQoanMpOwogIDwvc2NyaXB0Pgo8L2hlYWQ+Cjxib2R5PgogIDxzdmcgY2xhc3M9ImVkaXRvcmlhbCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgdmlld0JveD0iMCAyNCAxNTAgMjgiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPgogICAgPGRlZnM+CiAgICAgIDxwYXRoIGlkPSJnZW50bGUtd2F2ZSIgZD0iTS0xNjAgNDRjMzAgMCA1OC0xOCA4OC0xOHMgNTggMTggODggMTggNTgtMTggODgtMTggNTggMTggODggMTggdjQ0aC0zNTJ6Ii8+CiAgICA8L2RlZnM+CiAgICA8ZyBjbGFzcz0icGFyYWxsYXgiPgogICAgICA8dXNlIHhsaW5rOmhyZWY9IiNnZW50bGUtd2F2ZSIgeD0iNTAiIHk9IjAiIGZpbGw9IiI+PC91c2U+CiAgICAgIDx1c2UgeGxpbms6aHJlZj0iI2dlbnRsZS13YXZlIiB4PSI1MCIgeT0iMyIgZmlsbD0iIj48L3VzZT4KICAgICAgPHVzZSB4bGluazpocmVmPSIjZ2VudGxlLXdhdmUiIHg9IjUwIiB5PSI2IiBmaWxsPSIiPjwvdXNlPgogICAgPC9nPgogIDwvc3ZnPgoKICA8ZGl2IGNsYXNzPSJjb3Zlci1ib3giPjwvZGl2PgogIAogIDxkaXYgY2xhc3M9ImNvbnRlbnQiPjwvZGl2PgogIAogIDxkaXYgY2xhc3M9ImhlYWRlciI+WmVwaHdhcmU8L2Rpdj4KICAKICA8ZGl2IGNsYXNzPSJkZXNjcmlwdGlvbiI+VGhlIFVsdGltYXRlIEJvb2ttYXJrbGV0PC9kaXY+CiAgCiAgPGRpdiBjbGFzcz0iaW5wdXQtYXJlYSI+CiAgICA8ZGl2IGNsYXNzPSJsYWJlbC10ZXh0IiBmb3I9InNlbGVjdG9yIj5JIHdpc2ggdG8gYWNjZXNzPC9kaXY+CiAgICA8c2VsZWN0IGlkPSJzZWxlY3RvciIgdGl0bGU9IiI+CiAgICAgIDxvcHRpb24gdmFsdWU9ImdhbWVzIj5HYW1lczwvb3B0aW9uPgogICAgICA8b3B0aW9uIHZhbHVlPSJsaWJyYXJ5Ij5MaWJyYXJ5PC9vcHRpb24+CiAgICAgIDxvcHRpb24gdmFsdWU9Im11c2ljIj5NdXNpYzwvb3B0aW9uPgogICAgICA8b3B0aW9uIHZhbHVlPSJtZXNzYWdlcyI+TWVzc2FnZXM8L29wdGlvbj4KICAgICAgPG9wdGlvbiB2YWx1ZT0iY29ubmVjdCI+Q29ubmVjdDwvb3B0aW9uPgogICAgICA8b3B0aW9uIHZhbHVlPSJ3ZWJ0b29scyI+V2ViVG9vbHM8L29wdGlvbj4KICAgIDwvc2VsZWN0PgogICAgPGJ1dHRvbiBpZD0iZ28tYnV0dG9uIj5HbzwvYnV0dG9uPgogIDwvZGl2PgoKICA8YnV0dG9uIGlkPSJzZXR0aW5ncy1idXR0b24iIHRpdGxlPSJTZXR0aW5ncyI+PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgY29sb3I9IiNmZmYiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1zZXR0aW5ncy1pY29uIGx1Y2lkZS1zZXR0aW5ncyI+PHBhdGggZD0iTTkuNjcxIDQuMTM2YTIuMzQgMi4zNCAwIDAgMSA0LjY1OSAwIDIuMzQgMi4zNCAwIDAgMCAzLjMxOSAxLjkxNSAyLjM0IDIuMzQgMCAwIDEgMi4zMyA0LjAzMyAyLjM0IDIuMzQgMCAwIDAgMCAzLjgzMSAyLjM0IDIuMzQgMCAwIDEtMi4zMyA0LjAzMyAyLjM0IDIuMzQgMCAwIDAtMy4zMTkgMS45MTUgMi4zNCAyLjM0IDAgMCAxLTQuNjU5IDAgMi4zNCAyLjM0IDAgMCAwLTMuMzItMS45MTUgMi4zNCAyLjM0IDAgMCAxLTIuMzMtNC4wMzMgMi4zNCAyLjM0IDAgMCAwIDAtMy44MzFBMi4zNCAyLjM0IDAgMCAxIDYuMzUgNi4wNTFhMi4zNCAyLjM0IDAgMCAwIDMuMzE5LTEuOTE1Ii8+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMyIvPjwvc3ZnPjwvYnV0dG9uPgoKICA8IS0tIE5ld3MgT3ZlcmxheSAtLT4KICA8ZGl2IGlkPSJuZXdzLW92ZXJsYXkiPgogICAgPGRpdiBjbGFzcz0ibmV3cy1wYW5lbCI+CiAgICAgIDxidXR0b24gaWQ9Im5ld3MtY2xvc2UiIGNsYXNzPSJjbG9zZS1idG4iPsOXPC9idXR0b24+CiAgICAgIDxkaXYgY2xhc3M9Im5ld3MtY29udGVudCI+CiAgICAgICAgPGRpdiBjbGFzcz0ibmF2LXJvdyI+CiAgICAgICAgICA8c3BhbiBjbGFzcz0iYXJyb3cgbGVmdC1hcnJvdyIgdGl0bGU9IlByZXZpb3VzIj4mbHQ7PC9zcGFuPgogICAgICAgICAgPHNwYW4gY2xhc3M9Im5ld3MtdGl0bGUiPjwvc3Bhbj4KICAgICAgICAgIDxzcGFuIGNsYXNzPSJhcnJvdyByaWdodC1hcnJvdyIgdGl0bGU9Ik5leHQiPiZndDs8L3NwYW4+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0icGFnZS1kZXNjIj48L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJpbWctd3JhcCI+CiAgICAgICAgICA8aW1nIGNsYXNzPSJuZXdzLWltZyIgZHJhZ2dhYmxlPSJmYWxzZSIgYWx0PSIiPgogICAgICAgIDwvZGl2PgogICAgICAgIDx1bCBjbGFzcz0iY2hhbmdlcy1saXN0Ij48L3VsPgogICAgICA8L2Rpdj4KICAgIDwvZGl2PgogIDwvZGl2PgoKICA8IS0tIFNldHRpbmdzIE92ZXJsYXkgLS0+CiAgPGRpdiBpZD0ic2V0dGluZ3Mtb3ZlcmxheSIgc3R5bGU9ImRpc3BsYXk6IG5vbmU7Ij4KICAgIDxkaXYgY2xhc3M9InNldHRpbmdzLXBhbmVsIj4KICAgICAgPGgxPlNldHRpbmdzPC9oMT4KICAgICAgPGRpdiBjbGFzcz0ic2V0dGluZ3Mtc2VjdGlvbiI+CiAgICAgICAgPGxhYmVsPkRlZmF1bHQgU3RhcnRpbmcgT3B0aW9uOjwvbGFiZWw+CiAgICAgICAgPHNlbGVjdCBpZD0iZGVmYXVsdC1zZWxlY3QiPgogICAgICAgICAgPG9wdGlvbiB2YWx1ZT0iZ2FtZXMiPkdhbWVzPC9vcHRpb24+CiAgICAgICAgICA8b3B0aW9uIHZhbHVlPSJsaWJyYXJ5Ij5MaWJyYXJ5PC9vcHRpb24+CiAgICAgICAgICA8b3B0aW9uIHZhbHVlPSJtdXNpYyI+TXVzaWM8L29wdGlvbj4KICAgICAgICAgIDxvcHRpb24gdmFsdWU9ImNvbm5lY3QiPkNvbm5lY3Q8L29wdGlvbj4KICAgICAgICAgIDxvcHRpb24gdmFsdWU9IndlYnRvb2xzIj5XZWJUb29sczwvb3B0aW9uPgogICAgICAgIDwvc2VsZWN0PgogICAgICA8L2Rpdj4KICAgICAgPGRpdiBjbGFzcz0ic2V0dGluZ3Mtc2VjdGlvbiI+CiAgICAgICAgPGxhYmVsPlRoZW1lOjwvbGFiZWw+CiAgICAgICAgPGRpdiBjbGFzcz0idGhlbWUtcHJldmlldyIgaWQ9InRoZW1lLXByZXZpZXciPjwvZGl2PgogICAgICA8L2Rpdj4KICAgICAgPGRpdiBjbGFzcz0iYnV0dG9uLWNvbnRhaW5lciI+CiAgICAgICAgPGJ1dHRvbiBpZD0ic2V0dGluZ3Mtc2F2ZSI+U2F2ZTwvYnV0dG9uPgogICAgICAgIDxidXR0b24gaWQ9InNldHRpbmdzLWNsb3NlIj5DbG9zZTwvYnV0dG9uPgogICAgICA8L2Rpdj4KICAgIDwvZGl2PgogIDwvZGl2PgoKICA8IS0tIEluc3RydWN0aW9ucyBPdmVybGF5IC0tPgogIDxkaXYgaWQ9Imluc3RydWN0aW9ucy1vdmVybGF5IiBzdHlsZT0iZGlzcGxheTogbm9uZTsiPgogICAgPGRpdiBpZD0ib3ZlcmxheS1ib3giPgogICAgICA8aDE+SW5zdHJ1Y3Rpb25zPC9oMT4KICAgICAgPG9sIGlkPSJpbnN0cnVjdGlvbnMtbGlzdCI+CiAgICAgICAgPGxpPkNyZWF0ZSBhIGJvb2ttYXJrPC9saT4KICAgICAgICA8bGk+Q2xpY2sgdGhlICJDb3B5IiBidXR0b24gYmVsb3cgJiBDb3B5PC9saT4KICAgICAgICA8bGk+U2V0IHRoZSBjb2RlIGFzIHRoZSB1cmwgZm9yIHRoZSBib29rbWFyazwvbGk+CiAgICAgICAgPGxpPkhpdCBzYXZlPC9saT4KICAgICAgICA8bGk+VHJ5IGl0IG91dCE8L2xpPgogICAgICA8L29sPgogICAgICA8ZGl2IGNsYXNzPSJidXR0b24tY29udGFpbmVyIj4KICAgICAgICA8YnV0dG9uIGlkPSJjb3B5LWJ0biI+Q29weTwvYnV0dG9uPgogICAgICAgIDxidXR0b24gaWQ9Imluc3RydWN0aW9ucy1jbG9zZSI+Q2xvc2U8L2J1dHRvbj4KICAgICAgPC9kaXY+ICAKICAgIDwvZGl2PgogIDwvZGl2PgoKICA8IS0tIFN1Z2dlc3Rpb24gVGVhc2VyIE92ZXJsYXkgLS0+CiAgPGRpdiBpZD0ic3VnZ2VzdGlvbi10ZWFzZXItb3ZlcmxheSIgc3R5bGU9ImRpc3BsYXk6IG5vbmU7Ij4KICAgIDxkaXYgY2xhc3M9InN1Z2dlc3Rpb24tdGVhc2VyLXBhbmVsIj4KICAgICAgPGRpdiBjbGFzcz0idGVhc2VyLWljb24iPvCfkqE8L2Rpdj4KICAgICAgPGgyIGNsYXNzPSJ0ZWFzZXItdGl0bGUiPkdvdCBhIHN1Z2dlc3Rpb24/PC9oMj4KICAgICAgPHAgY2xhc3M9InRlYXNlci1ib2R5Ij5JJ20gcnVubmluZyBvdXQgb2YgaWRlYXMgb24gd2hhdCB0byBtYWtlLCB3aGF0IHRvIGFkZCwgYW5kIHdoYXQgdG8gZG8uIHBsZWFzZSBtYWtlIHNvbWUgc3VnZ2VzdGlvbnMgYW5kIGlmIGl0J3MgcG9zc2libGUgSSdsbCB0cnkgbXkgYmVzdCB0byBkbyBpdC4gSSdtIG5vdCBhZGRpbmcgaW5hcHByb3ByaWF0ZSBjb250ZW50IG9yIHVucmVsZWFzZWQgc3R1ZmYgbGlrZSB0aGUgYXZhdGFyIG1vdmllLjwvcD4KICAgICAgPGRpdiBjbGFzcz0iYnV0dG9uLWNvbnRhaW5lciI+CiAgICAgICAgPGJ1dHRvbiBpZD0ic3VnZ2VzdGlvbi10ZWFzZXItb2siPlN1cmUhPC9idXR0b24+CiAgICAgICAgPGJ1dHRvbiBpZD0ic3VnZ2VzdGlvbi10ZWFzZXItc2tpcCI+TWF5YmUgbGF0ZXI8L2J1dHRvbj4KICAgICAgPC9kaXY+CiAgICA8L2Rpdj4KICA8L2Rpdj4KCiAgPCEtLSBTdWdnZXN0aW9uIEZvcm0gT3ZlcmxheSAtLT4KICA8ZGl2IGlkPSJzdWdnZXN0aW9uLWZvcm0tb3ZlcmxheSIgc3R5bGU9ImRpc3BsYXk6IG5vbmU7Ij4KICAgIDxkaXYgY2xhc3M9InN1Z2dlc3Rpb24tZm9ybS1wYW5lbCI+CiAgICAgIDxidXR0b24gaWQ9InN1Z2dlc3Rpb24tZm9ybS1jbG9zZSIgY2xhc3M9ImNsb3NlLWJ0biI+w5c8L2J1dHRvbj4KICAgICAgPGgyIGNsYXNzPSJmb3JtLXRpdGxlIj5TZW5kIEZlZWRiYWNrPC9oMj4KICAgICAgPGRpdiBjbGFzcz0iZm9ybS1ncm91cCI+CiAgICAgICAgPGxhYmVsIGNsYXNzPSJmb3JtLWxhYmVsIj5UeXBlPC9sYWJlbD4KICAgICAgICA8c2VsZWN0IGlkPSJzdWdnZXN0aW9uLXR5cGUiIGNsYXNzPSJmb3JtLXNlbGVjdCI+CiAgICAgICAgICA8b3B0aW9uIHZhbHVlPSJTdWdnZXN0aW9uIj7wn5KhIFN1Z2dlc3Rpb248L29wdGlvbj4KICAgICAgICAgIDxvcHRpb24gdmFsdWU9IkJ1ZyBGaXgiPvCfkJsgQnVnIEZpeDwvb3B0aW9uPgogICAgICAgICAgPG9wdGlvbiB2YWx1ZT0iR2FtZSBSZXF1ZXN0Ij7wn46uIEdhbWUgUmVxdWVzdDwvb3B0aW9uPgogICAgICAgICAgPG9wdGlvbiB2YWx1ZT0iT3RoZXIiPuKcie+4jyBPdGhlcjwvb3B0aW9uPgogICAgICAgIDwvc2VsZWN0PgogICAgICA8L2Rpdj4KICAgICAgPGRpdiBjbGFzcz0iZm9ybS1ncm91cCI+CiAgICAgICAgPGxhYmVsIGNsYXNzPSJmb3JtLWxhYmVsIj5EZXRhaWxzPC9sYWJlbD4KICAgICAgICA8dGV4dGFyZWEgaWQ9InN1Z2dlc3Rpb24tdGV4dCIgY2xhc3M9ImZvcm0tdGV4dGFyZWEiIHBsYWNlaG9sZGVyPSJEZXNjcmliZSB5b3VyIGlkZWEgb3IgaXNzdWUuLi4iIG1heGxlbmd0aD0iMTAwMCI+PC90ZXh0YXJlYT4KICAgICAgICA8c3BhbiBjbGFzcz0iY2hhci1jb3VudCI+PHNwYW4gaWQ9ImNoYXItbnVtIj4wPC9zcGFuPi8xMDAwPC9zcGFuPgogICAgICA8L2Rpdj4KICAgICAgPGRpdiBjbGFzcz0iYnV0dG9uLWNvbnRhaW5lciI+CiAgICAgICAgPGJ1dHRvbiBpZD0ic3VnZ2VzdGlvbi1zdWJtaXQiPlNlbmQ8L2J1dHRvbj4KICAgICAgICA8YnV0dG9uIGlkPSJzdWdnZXN0aW9uLWZvcm0tY2FuY2VsIj5DYW5jZWw8L2J1dHRvbj4KICAgICAgPC9kaXY+CiAgICAgIDxkaXYgaWQ9InN1Z2dlc3Rpb24tZmVlZGJhY2siIGNsYXNzPSJzdWdnZXN0aW9uLWZlZWRiYWNrIiBzdHlsZT0iZGlzcGxheTpub25lOyI+PC9kaXY+CiAgICA8L2Rpdj4KICA8L2Rpdj4KCiAgPHByZSBpZD0idG8tY29weSIgc3R5bGU9InBvc2l0aW9uOiBmaXhlZDsgb3BhY2l0eTogMDsgcG9pbnRlci1ldmVudHM6IG5vbmU7IHVzZXItc2VsZWN0OiB0ZXh0OyB6LWluZGV4OiAtMTsiPjwvcHJlPgoKICA8IS0tIEdBUyAtLT4KICA8c2NyaXB0IGFzeW5jIHNyYz0iaHR0cHM6Ly93d3cuZ29vZ2xldGFnbWFuYWdlci5jb20vZ3RhZy9qcz9pZD1HLVhTNFpTOTNWWVQiPjwvc2NyaXB0PgogIDxzY3JpcHQ+CiAgICB3aW5kb3cuZGF0YUxheWVyID0gd2luZG93LmRhdGFMYXllciB8fCBbXTsKICAgIGZ1bmN0aW9uIGd0YWcoKXtkYXRhTGF5ZXIucHVzaChhcmd1bWVudHMpO30KICAgIGd0YWcoJ2pzJywgbmV3IERhdGUoKSk7CgogICAgZ3RhZygnY29uZmlnJywgJ0ctWFM0WlM5M1ZZVCcpOwogIDwvc2NyaXB0Pgo8L2JvZHk+CjwvaHRtbD4=");
-        document.getElementById('site').srcdoc = decoded;
-      </script>
+              height:100%;border:none;z-index:999999;"
+        srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;Zephware&lt;/title&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;https://fonts.googleapis.com/css2?family=Fredoka&amp;display=swap&quot;&gt;
+  &lt;script&gt;
+    if (window.location.href === &quot;https://storage.googleapis.com/zephware/index.html&quot;) { window.location.replace(&quot;https://zephware.storage.googleapis.com/index.html&quot;); }
+    const t = Date.now();
+    const _base = 'https://cdn.jsdelivr.net/gh/TrulyZeph/zw-singlefile@main/';
+    const css = document.createElement('link');
+    css.rel = 'stylesheet';
+    css.href = _base + 'main.css?t=' + t;
+    document.head.appendChild(css);
+    const js = document.createElement('script');
+    js.src = _base + 'main.js?t=' + t;
+    js.defer = true;
+    document.head.appendChild(js);
+  &lt;/script&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;svg class=&quot;editorial&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; xmlns:xlink=&quot;http://www.w3.org/1999/xlink&quot; viewBox=&quot;0 24 150 28&quot; preserveAspectRatio=&quot;none&quot;&gt;
+    &lt;defs&gt;
+      &lt;path id=&quot;gentle-wave&quot; d=&quot;M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z&quot;/&gt;
+    &lt;/defs&gt;
+    &lt;g class=&quot;parallax&quot;&gt;
+      &lt;use xlink:href=&quot;#gentle-wave&quot; x=&quot;50&quot; y=&quot;0&quot; fill=&quot;&quot;&gt;&lt;/use&gt;
+      &lt;use xlink:href=&quot;#gentle-wave&quot; x=&quot;50&quot; y=&quot;3&quot; fill=&quot;&quot;&gt;&lt;/use&gt;
+      &lt;use xlink:href=&quot;#gentle-wave&quot; x=&quot;50&quot; y=&quot;6&quot; fill=&quot;&quot;&gt;&lt;/use&gt;
+    &lt;/g&gt;
+  &lt;/svg&gt;
+  &lt;div class=&quot;cover-box&quot;&gt;&lt;/div&gt;
+  
+  &lt;div class=&quot;content&quot;&gt;&lt;/div&gt;
+  
+  &lt;div class=&quot;header&quot;&gt;Zephware&lt;/div&gt;
+  
+  &lt;div class=&quot;description&quot;&gt;The Ultimate Bookmarklet&lt;/div&gt;
+  
+  &lt;div class=&quot;input-area&quot;&gt;
+    &lt;div class=&quot;label-text&quot; for=&quot;selector&quot;&gt;I wish to access&lt;/div&gt;
+    &lt;select id=&quot;selector&quot; title=&quot;&quot;&gt;
+      &lt;option value=&quot;games&quot;&gt;Games&lt;/option&gt;
+      &lt;option value=&quot;library&quot;&gt;Library&lt;/option&gt;
+      &lt;option value=&quot;music&quot;&gt;Music&lt;/option&gt;
+      &lt;option value=&quot;messages&quot;&gt;Messages&lt;/option&gt;
+      &lt;option value=&quot;connect&quot;&gt;Connect&lt;/option&gt;
+      &lt;option value=&quot;webtools&quot;&gt;WebTools&lt;/option&gt;
+    &lt;/select&gt;
+    &lt;button id=&quot;go-button&quot;&gt;Go&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;button id=&quot;settings-button&quot; title=&quot;Settings&quot;&gt;&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;24&quot; height=&quot;24&quot; color=&quot;#fff&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; class=&quot;lucide lucide-settings-icon lucide-settings&quot;&gt;&lt;path d=&quot;M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915&quot;/&gt;&lt;circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;3&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;
+  &lt;!-- News Overlay --&gt;
+  &lt;div id=&quot;news-overlay&quot;&gt;
+    &lt;div class=&quot;news-panel&quot;&gt;
+      &lt;button id=&quot;news-close&quot; class=&quot;close-btn&quot;&gt;×&lt;/button&gt;
+      &lt;div class=&quot;news-content&quot;&gt;
+        &lt;div class=&quot;nav-row&quot;&gt;
+          &lt;span class=&quot;arrow left-arrow&quot; title=&quot;Previous&quot;&gt;&amp;lt;&lt;/span&gt;
+          &lt;span class=&quot;news-title&quot;&gt;&lt;/span&gt;
+          &lt;span class=&quot;arrow right-arrow&quot; title=&quot;Next&quot;&gt;&amp;gt;&lt;/span&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;page-desc&quot;&gt;&lt;/div&gt;
+        &lt;div class=&quot;img-wrap&quot;&gt;
+          &lt;img class=&quot;news-img&quot; draggable=&quot;false&quot; alt=&quot;&quot;&gt;
+        &lt;/div&gt;
+        &lt;ul class=&quot;changes-list&quot;&gt;&lt;/ul&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;!-- Settings Overlay --&gt;
+  &lt;div id=&quot;settings-overlay&quot; style=&quot;display: none;&quot;&gt;
+    &lt;div class=&quot;settings-panel&quot;&gt;
+      &lt;h1&gt;Settings&lt;/h1&gt;
+      &lt;div class=&quot;settings-section&quot;&gt;
+        &lt;label&gt;Default Starting Option:&lt;/label&gt;
+        &lt;select id=&quot;default-select&quot;&gt;
+          &lt;option value=&quot;games&quot;&gt;Games&lt;/option&gt;
+          &lt;option value=&quot;library&quot;&gt;Library&lt;/option&gt;
+          &lt;option value=&quot;music&quot;&gt;Music&lt;/option&gt;
+          &lt;option value=&quot;connect&quot;&gt;Connect&lt;/option&gt;
+          &lt;option value=&quot;webtools&quot;&gt;WebTools&lt;/option&gt;
+        &lt;/select&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;settings-section&quot;&gt;
+        &lt;label&gt;Theme:&lt;/label&gt;
+        &lt;div class=&quot;theme-preview&quot; id=&quot;theme-preview&quot;&gt;&lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;button-container&quot;&gt;
+        &lt;button id=&quot;settings-save&quot;&gt;Save&lt;/button&gt;
+        &lt;button id=&quot;settings-close&quot;&gt;Close&lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;!-- Instructions Overlay --&gt;
+  &lt;div id=&quot;instructions-overlay&quot; style=&quot;display: none;&quot;&gt;
+    &lt;div id=&quot;overlay-box&quot;&gt;
+      &lt;h1&gt;Instructions&lt;/h1&gt;
+      &lt;ol id=&quot;instructions-list&quot;&gt;
+        &lt;li&gt;Create a bookmark&lt;/li&gt;
+        &lt;li&gt;Click the &quot;Copy&quot; button below &amp; Copy&lt;/li&gt;
+        &lt;li&gt;Set the code as the url for the bookmark&lt;/li&gt;
+        &lt;li&gt;Hit save&lt;/li&gt;
+        &lt;li&gt;Try it out!&lt;/li&gt;
+      &lt;/ol&gt;
+      &lt;div class=&quot;button-container&quot;&gt;
+        &lt;button id=&quot;copy-btn&quot;&gt;Copy&lt;/button&gt;
+        &lt;button id=&quot;instructions-close&quot;&gt;Close&lt;/button&gt;
+      &lt;/div&gt;  
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;!-- Suggestion Teaser Overlay --&gt;
+  &lt;div id=&quot;suggestion-teaser-overlay&quot; style=&quot;display: none;&quot;&gt;
+    &lt;div class=&quot;suggestion-teaser-panel&quot;&gt;
+      &lt;div class=&quot;teaser-icon&quot;&gt;💡&lt;/div&gt;
+      &lt;h2 class=&quot;teaser-title&quot;&gt;Got a suggestion?&lt;/h2&gt;
+      &lt;p class=&quot;teaser-body&quot;&gt;I'm running out of ideas on what to make, what to add, and what to do. please make some suggestions and if it's possible I'll try my best to do it. I'm not adding inappropriate content or unreleased stuff like the avatar movie.&lt;/p&gt;
+      &lt;div class=&quot;button-container&quot;&gt;
+        &lt;button id=&quot;suggestion-teaser-ok&quot;&gt;Sure!&lt;/button&gt;
+        &lt;button id=&quot;suggestion-teaser-skip&quot;&gt;Maybe later&lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;!-- Suggestion Form Overlay --&gt;
+  &lt;div id=&quot;suggestion-form-overlay&quot; style=&quot;display: none;&quot;&gt;
+    &lt;div class=&quot;suggestion-form-panel&quot;&gt;
+      &lt;button id=&quot;suggestion-form-close&quot; class=&quot;close-btn&quot;&gt;×&lt;/button&gt;
+      &lt;h2 class=&quot;form-title&quot;&gt;Send Feedback&lt;/h2&gt;
+      &lt;div class=&quot;form-group&quot;&gt;
+        &lt;label class=&quot;form-label&quot;&gt;Type&lt;/label&gt;
+        &lt;select id=&quot;suggestion-type&quot; class=&quot;form-select&quot;&gt;
+          &lt;option value=&quot;Suggestion&quot;&gt;💡 Suggestion&lt;/option&gt;
+          &lt;option value=&quot;Bug Fix&quot;&gt;🐛 Bug Fix&lt;/option&gt;
+          &lt;option value=&quot;Game Request&quot;&gt;🎮 Game Request&lt;/option&gt;
+          &lt;option value=&quot;Other&quot;&gt;✉️ Other&lt;/option&gt;
+        &lt;/select&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;form-group&quot;&gt;
+        &lt;label class=&quot;form-label&quot;&gt;Details&lt;/label&gt;
+        &lt;textarea id=&quot;suggestion-text&quot; class=&quot;form-textarea&quot; placeholder=&quot;Describe your idea or issue...&quot; maxlength=&quot;1000&quot;&gt;&lt;/textarea&gt;
+        &lt;span class=&quot;char-count&quot;&gt;&lt;span id=&quot;char-num&quot;&gt;0&lt;/span&gt;/1000&lt;/span&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;button-container&quot;&gt;
+        &lt;button id=&quot;suggestion-submit&quot;&gt;Send&lt;/button&gt;
+        &lt;button id=&quot;suggestion-form-cancel&quot;&gt;Cancel&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div id=&quot;suggestion-feedback&quot; class=&quot;suggestion-feedback&quot; style=&quot;display:none;&quot;&gt;&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;pre id=&quot;to-copy&quot; style=&quot;position: fixed; opacity: 0; pointer-events: none; user-select: text; z-index: -1;&quot;&gt;&lt;/pre&gt;
+  &lt;script src=&quot;main.js&quot;&gt;&lt;/script&gt;
+  &lt;!-- GAS --&gt;
+  &lt;script async src=&quot;https://www.googletagmanager.com/gtag/js?id=G-XS4ZS93VYT&quot;&gt;&lt;/script&gt;
+  &lt;script&gt;
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XS4ZS93VYT');
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;"></iframe>
     </body>
   </foreignObject>
 </svg>

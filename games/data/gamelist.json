@@ -21,24 +21,24 @@
   "type": "gameBuild"
 },
 {
-  "url": "polytrack/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/polytrack/splash.png",
-  "label": "PolyTrack"
+  "image": "../assets/games/polytrack.png",
+  "label": "Polytrack",
+  "url": "html/polytrack.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/basketball-stars/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/basketball-stars/assets/images/basketball-stars.png",
-  "label": "Basketball Stars"
+  "image": "../assets/games/basketballstars.jpg",
+  "label": "Basketball Stars",
+  "url": "html/basketballstars.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/retro-bowl/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/retro-bowl/img/icon.jpg",
-  "label": "Retro Bowl"
+  "image": "../assets/games/retrobowl.png",
+  "label": "Retro Bowl",
+  "url": "html/retrobowl.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/rbcollege/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/rbcollege/unnamed.png",
-  "label": "Retro Bowl College"
+  "image": "../assets/games/retrobowlcollege.png",
+  "label": "Retro Bowl College",
+  "url": "html/retrobowlcollege.html"
 },
 {
   "url": "balatro/index.html",
@@ -216,119 +216,119 @@
   "url": "gdlite/index.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/slope2/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/slope2/splash.png",
-  "label": "Slope 2"
+  "image": "../assets/games/slope2.jpg",
+  "label": "Slope 2",
+  "url": "html/slope2.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/amongus/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/amongus/IMG_5257.jpeg",
-  "label": "Among Us"
+  "image": "../assets/games/amongus.png",
+  "label": "Among Us",
+  "url": "html/amongus.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/DogeMiner/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/DogeMiner/img/dogeminer_300x300.png",
-  "label": "Doge Miner"
+  "image": "../assets/games/dogeminer.png",
+  "label": "Doge Miner",
+  "url": "html/dogeminer.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/riddleschool/riddleschool1/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/riddleschool/IMG_5260.png",
-  "label": "Riddle School 1"
+  "image": "../assets/games/riddleschool.png",
+  "label": "Riddle School",
+  "url": "html/riddleschool.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/riddleschool/riddleschool2/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/riddleschool/IMG_5261.png",
-  "label": "Riddle School 2"
+  "image": "../assets/games/riddleschool2.png",
+  "label": "Riddle School 2",
+  "url": "html/riddleschool2.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/riddleschool/riddleschool3/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/riddleschool/IMG_5262.png",
-  "label": "Riddle School 3"
+  "image": "../assets/games/riddleschool3.png",
+  "label": "Riddle School 3",
+  "url": "html/riddleschool3.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/riddleschool/riddleschool4/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/riddleschool/IMG_5263.png",
-  "label": "Riddle School 4"
+  "image": "../assets/games/riddleschool4.png",
+  "label": "Riddle School 4",
+  "url": "html/riddleschool4.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/riddleschool/riddleschool5/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/riddleschool/IMG_5264.png",
-  "label": "Riddle School 5"
+  "image": "../assets/games/riddleschool5.png",
+  "label": "Riddle School 5",
+  "url": "html/riddleschool5.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/riddleschool/riddletransfer/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/riddleschool/IMG_5265.png",
-  "label": "Riddle Transfer"
+  "image": "../assets/games/riddletransfer.png",
+  "label": "Riddle Transfer",
+  "url": "html/riddletransfer.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/riddleschool/riddletransfer2/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/riddleschool/IMG_5266.png",
-  "label": "Riddle Transfer 2"
+  "image": "../assets/games/riddletransfer2.png",
+  "label": "Riddle Transfer 2",
+  "url": "html/riddletransfer2.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/bitlife/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/bitlife/logo.png",
-  "label": "Bitlife"
+  "image": "../assets/games/bitlife.png",
+  "label": "Bitlife",
+  "url": "html/bitlife.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/adofai/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/adofai/adofai.jpeg",
-  "label": "A Dance of Fire and Ice"
+  "image": "../assets/games/adanceoffireandice.png",
+  "label": "A Dance of Fire and Ice",
+  "url": "html/adanceoffireandice.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/basketball-stars/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/basketball-stars/assets/images/basketball-stars.png",
-  "label": "Basketball Stars"
+  "image": "../assets/games/awesometanks2.png",
+  "label": "Awesome Tanks 2",
+  "url": "html/awesometanks2.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/awesometanks2/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/awesometanks2/IMG_5282.png",
-  "label": "Awesome Tanks 2"
+  "image": "../assets/games/boxingrandom.webp",
+  "label": "Boxing Random",
+  "url": "html/boxingrandom.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/boxing-random/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/boxing-random/512x512.jpg",
-  "label": "Boxing Random"
+  "image": "../assets/games/soccerrandom.jpg",
+  "label": "Soccer Random",
+  "url": "html/soccerrandom.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/soccerrandom/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/soccerrandom/unnamed.png",
-  "label": "Soccer Random"
+  "image": "../assets/games/btd1.jpg",
+  "label": "BTD 1",
+  "url": "html/btd1.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/bloonstd/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/bloonstd/bloonstd.jpg",
-  "label": "BTD"
+  "image": "../assets/games/btd2.jpg",
+  "label": "BTD 2",
+  "url": "html/btd2.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/bloonstd2/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/bloonstd2/bloonstd2.png",
-  "label": "BTD 2"
+  "image": "../assets/games/btd3.jpg",
+  "label": "BTD 3",
+  "url": "html/btd3.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/bloonstd3/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/bloonstd3/IMG_5313.jpeg",
-  "label": "BTD 3"
+  "image": "../assets/games/btd4.jpg",
+  "label": "BTD 4",
+  "url": "html/btd4.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/bloonstd4/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/bloonstd4/IMG_5314.jpeg",
-  "label": "BTD 4"
+  "image": "../assets/games/btd5.jpg",
+  "label": "BTD 5",
+  "url": "html/btd5.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/bad-ice-cream/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/bad-ice-cream/bad-ice-cream.png",
-  "label": "Bad Ice Cream"
+  "image": "../assets/games/badicecream.png",
+  "label": "Bad Ice Cream",
+  "url": "html/badicecream.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/bad-ice-cream-2/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/bad-ice-cream-2/bad-ice-cream-2.png",
-  "label": "Bad Ice Cream 2"
+  "image": "../assets/games/badicecream2.png",
+  "label": "Bad Ice Cream 2",
+  "url": "html/badicecream2.html"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/load/bad-ice-cream-3/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/load/bad-ice-cream-3/bad-ice-cream-3.png",
-  "label": "Bad Ice Cream 3"
+  "image": "../assets/games/badicecream3.png",
+  "label": "Bad Ice Cream 3",
+  "url": "html/badicecream3.html"
 },
 {
   "url": "https://hypackel.storage.googleapis.com/files/load/melonplayground/index.html",
@@ -749,9 +749,9 @@
   "label": "Slow Roads.io"
 },
 {
-  "url": "https://hypackel.storage.googleapis.com/files/basketrandom/index.html",
-  "image": "https://hypackel.storage.googleapis.com/files/basketrandom/splash.jpeg",
-  "label": "Basket Random"
+  "image": "../assets/games/basketrandom.png",
+  "label": "Basket Random",
+  "url": "html/Basketrandom.html"
 },
 {
   "url": "volleyrandom/index.html",
@@ -817,11 +817,6 @@
   "image": "../assets/games/minecraft.webp",
   "label": "Minecraft 1.12.2",
   "url": "html/minecraft1.12.2.html"
-},
-{
-  "image": "../assets/games/basketrandom.png",
-  "label": "Basket Random",
-  "url": "html/Basketrandom.html"
 },
 {
   "image": "../assets/games/bendy.png",
@@ -1084,11 +1079,6 @@
   "url": "html/tanukisunset.html"
 },
 {
-  "image": "../assets/games/polytrack.png",
-  "label": "Polytrack",
-  "url": "html/polytrack.html"
-},
-{
   "image": "../assets/games/badpiggies.webp",
   "label": "Bad Piggies",
   "url": "html/badpiggies.html"
@@ -1164,31 +1154,6 @@
   "url": "html/chessgame.html"
 },
 {
-  "image": "../assets/games/btd1.jpg",
-  "label": "BTD1",
-  "url": "html/btd1.html"
-},
-{
-  "image": "../assets/games/btd2.jpg",
-  "label": "BTD2",
-  "url": "html/btd2.html"
-},
-{
-  "image": "../assets/games/btd3.jpg",
-  "label": "BTD3",
-  "url": "html/btd3.html"
-},
-{
-  "image": "../assets/games/btd4.jpg",
-  "label": "BTD4",
-  "url": "html/btd4.html"
-},
-{
-  "image": "../assets/games/btd5.jpg",
-  "label": "BTD5",
-  "url": "html/btd5.html"
-},
-{
   "image": "../assets/games/survivalrace.jpg",
   "label": "Survival Race",
   "url": "html/survivalrace.html"
@@ -1207,11 +1172,6 @@
   "image": "../assets/games/ocarinaoftime.jpg",
   "label": "The Legend of Zelda: Ocarina of Time",
   "url": "html/ocarinaoftime.html"
-},
-{
-  "image": "../assets/games/amongus.png",
-  "label": "Among Us",
-  "url": "html/amongus.html"
 },
 {
   "image": "../assets/games/territorialio.webp",
@@ -1349,11 +1309,6 @@
   "url": "html/rerun.html"
 },
 {
-  "image": "../assets/games/bitlife.png",
-  "label": "Bitlife",
-  "url": "html/bitlife.html"
-},
-{
   "image": "../assets/games/pokemonwhite2.jpg",
   "label": "Pokemon White 2",
   "url": "html/pokemonwhite2.html"
@@ -1397,16 +1352,6 @@
   "image": "../assets/games/10minutestilldawn.jpg",
   "label": "10 Minutes till Dawn",
   "url": "html/10minutestilldawn.html"
-},
-{
-  "image": "../assets/games/retrobowl.png",
-  "label": "Retro Bowl",
-  "url": "html/retrobowl.html"
-},
-{
-  "image": "../assets/games/retrobowlcollege.png",
-  "label": "Retro Bowl College",
-  "url": "html/retrobowlcollege.html"
 },
 {
   "image": "../assets/games/rooftopsnipers.webp",
@@ -1474,11 +1419,6 @@
   "url": "html/slope1.html"
 },
 {
-  "image": "../assets/games/slope2.jpg",
-  "label": "Slope 2",
-  "url": "html/slope2.html"
-},
-{
   "image": "../assets/games/slope3.jpg",
   "label": "Slope 3",
   "url": "html/slope3.html"
@@ -1514,24 +1454,9 @@
   "url": "html/deltarunegame.html"
 },
 {
-  "image": "../assets/games/boxingrandom.webp",
-  "label": "Boxing Random",
-  "url": "html/boxingrandom.html"
-},
-{
-  "image": "../assets/games/soccerrandom.jpg",
-  "label": "Soccer Random",
-  "url": "html/soccerrandom.html"
-},
-{
   "image": "../assets/games/volleyrandom.jpg",
   "label": "Volley Random",
   "url": "html/volleyrandom.html"
-},
-{
-  "image": "../assets/games/basketballstars.jpg",
-  "label": "Basketball Stars",
-  "url": "html/basketballstars.html"
 },
 {
   "image": "../assets/games/bloodmoney.png",
@@ -1547,11 +1472,6 @@
   "image": "../assets/games/thatsnotmyneighbour.jpg",
   "label": "That's Not My Neighbour",
   "url": "html/thatsnotmyneighbour.html"
-},
-{
-  "image": "../assets/games/dogeminer.png",
-  "label": "Doge Miner",
-  "url": "html/dogeminer.html"
 },
 {
   "image": "../assets/games/angrybirds.png",
@@ -2299,11 +2219,6 @@
   "url": "html/fireboyandwatergirl3.html"
 },
 {
-  "image": "../assets/games/adanceoffireandice.png",
-  "label": "A Dance of Fire and Ice",
-  "url": "html/adanceoffireandice.html"
-},
-{
   "image": "../assets/games/adventurecapitalist.png",
   "label": "Adventure Capitalist",
   "url": "html/adventurecapitalist.html"
@@ -2462,11 +2377,6 @@
   "image": "../assets/games/awesometanks.png",
   "label": "Awesome Tanks",
   "url": "html/awesometanks.html"
-},
-{
-  "image": "../assets/games/awesometanks2.png",
-  "label": "Awesome Tanks 2",
-  "url": "html/awesometanks2.html"
 },
 {
   "image": "../assets/games/bankrobbery2.webp",
@@ -2697,21 +2607,6 @@
   "image": "../assets/games/baconmaydie.png",
   "label": "Bacon May Die",
   "url": "html/baconmaydie.html"
-},
-{
-  "image": "../assets/games/badicecream.png",
-  "label": "Bad Ice Cream",
-  "url": "html/badicecream.html"
-},
-{
-  "image": "../assets/games/badicecream2.png",
-  "label": "Bad Ice Cream 2",
-  "url": "html/badicecream2.html"
-},
-{
-  "image": "../assets/games/badicecream3.png",
-  "label": "Bad Ice Cream 3",
-  "url": "html/badicecream3.html"
 },
 {
   "image": "../assets/games/badmondaysimulator.png",
@@ -3667,41 +3562,6 @@
   "image": "../assets/games/richrun3d.png",
   "label": "Rich Run 3D",
   "url": "html/richrun3d.html"
-},
-{
-  "image": "../assets/games/riddleschool.png",
-  "label": "Riddle School",
-  "url": "html/riddleschool.html"
-},
-{
-  "image": "../assets/games/riddleschool2.png",
-  "label": "Riddle School 2",
-  "url": "html/riddleschool2.html"
-},
-{
-  "image": "../assets/games/riddleschool3.png",
-  "label": "Riddle School 3",
-  "url": "html/riddleschool3.html"
-},
-{
-  "image": "../assets/games/riddleschool4.png",
-  "label": "Riddle School 4",
-  "url": "html/riddleschool4.html"
-},
-{
-  "image": "../assets/games/riddleschool5.png",
-  "label": "Riddle School 5",
-  "url": "html/riddleschool5.html"
-},
-{
-  "image": "../assets/games/riddletransfer.png",
-  "label": "Riddle Transfer",
-  "url": "html/riddletransfer.html"
-},
-{
-  "image": "../assets/games/riddletransfer2.png",
-  "label": "Riddle Transfer 2",
-  "url": "html/riddletransfer2.html"
 },
 {
   "image": "../assets/games/rigbmx.png",
